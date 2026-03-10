@@ -1,0 +1,17 @@
+<html lang="pl">
+    <head>
+        <meta charset="utf-8">
+        <style>
+            body {text-align: center;}
+        </style>
+    </head>
+    <body>
+        <p id="wynik"></p>
+        <script>
+            let tablica = ["uno","dos","tres"];
+            let wynik = document.getElementById("wynik");
+            for (let i = 0; i < tablica.length; i++) {
+                wynik.innerHTML += (i + 1) + "." + tablica[i] + "<br>";}
+        </script>
+    </body>
+</html>
